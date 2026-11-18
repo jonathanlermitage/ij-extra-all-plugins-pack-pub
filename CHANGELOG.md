@@ -1,6 +1,6 @@
 # Extra Tools Pack Change Log
 
-## 2026.1.19 (WIP)
+## 2026.1.19 (2026/11/18)
 * integrates the latest version of Extra Icons (2026.1.17):
   * support `.claude` folders.
   * support `.junie` folders.
@@ -19,6 +19,8 @@
 * integrates the latest version of Extra ToolWindow Colorful Icons (2026.1.17):
   * improve support of the `Unit Tests` Run Configuration icon in Rider. The `Tests` tool window icon was colored, but not the Run Configuration icon.
   * support the Rust Cargo tool window icon.
+* integrates the latest version of Extra IDE Tweaks (2026.1.18):
+  * various minor code reworks.
 
 ## 2026.1.18 (2026/10/20)
 * integrates the latest version of Extra Icons (2026.1.16):
