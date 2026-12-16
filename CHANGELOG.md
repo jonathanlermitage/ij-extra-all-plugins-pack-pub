@@ -1,5 +1,14 @@
 # Extra Tools Pack Change Log
 
+## 2026.1.21 (WIP)
+* C# support is now enabled by default on new installations.
+* integrates the latest version of Extra Icons (2026.1.19):
+  * implement [#246](https://github.com/jonathanlermitage/intellij-extra-icons-plugin/issues/246): add icons for C# `union` types and `closed` record classes.
+* integrates the latest version of Extra ToolWindow Colorful Icons (2026.1.19):
+  * add colors to the Git Worktree menu icon.
+  * add colors to the star icon for plugin's rating in the IDE's Plugins manager.
+  * add colors to the badge icon for bundled plugin updated in IDE's Plugins manager.
+
 ## 2026.1.20 (2026/12/08)
 * the minimal IDE version is now 2026.1.5.2.
 * fix usage of some JetBrains deprecated APIs, improving the compatibility with future IDEs (2027.1+).
