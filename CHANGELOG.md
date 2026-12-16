@@ -1,8 +1,8 @@
 # Extra Tools Pack Change Log
 
 ## 2026.1.21 (WIP)
-* C# support is now enabled by default on new installations.
 * integrates the latest version of Extra Icons (2026.1.19):
+  * C# support is now enabled by default on new installations.
   * implement [#246](https://github.com/jonathanlermitage/intellij-extra-icons-plugin/issues/246): add icons for C# `union` types and `closed` record classes.
   * fix tooltips in Settings where HTML tags are displayed as plain text.
 * integrates the latest version of Extra ToolWindow Colorful Icons (2026.1.19):
