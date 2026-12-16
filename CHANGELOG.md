@@ -4,7 +4,7 @@
 * integrates the latest version of Extra Icons (2026.1.19):
   * C# support is now enabled by default on new installations.
   * implement [#246](https://github.com/jonathanlermitage/intellij-extra-icons-plugin/issues/246): add icons for C# `union` types and `closed` record classes.
-  * fix tooltips in Settings where HTML tags are displayed as plain text.
+  * fix tooltips in Settings where HTML tags were displayed as plain text.
 * integrates the latest version of Extra ToolWindow Colorful Icons (2026.1.19):
   * add colors to the Git Worktree menu icon.
   * add colors to the star icon for plugin's rating in the IDE's Plugins manager.
