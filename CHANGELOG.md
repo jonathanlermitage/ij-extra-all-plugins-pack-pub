@@ -8,6 +8,7 @@
   * add colors to the Git Worktree menu icon.
   * add colors to the star icon for plugin's rating in the IDE's Plugins manager.
   * add colors to the badge icon for bundled plugin updated in IDE's Plugins manager.
+  * add colors to the badge icon for downloadable plugin in IDE's Plugins manager.
 
 ## 2026.1.20 (2026/12/08)
 * the minimal IDE version is now 2026.1.5.2.
